@@ -1,0 +1,95 @@
+# Dependencies
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+
+# Next.js
+.next/
+out/
+build/
+
+# Environment variables
+.env
+.env.local
+.env.development.local
+.env.test.local
+.env.production.local
+
+# Vercel
+.vercel
+
+# TypeScript
+*.tsbuildinfo
+next-env.d.ts
+
+# Testing
+coverage/
+.nyc_output
+
+# IDE and Editor
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# OS Files
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
+Desktop.ini
+
+# Logs
+logs/
+*.log
+
+# Cache directories
+.cache/
+.parcel-cache/
+.eslintcache
+.stylelintcache
+
+# Temporary directories
+tmp/
+temp/
+
+# Database
+*.sqlite
+*.sqlite3
+*.db
+
+# Certificates and keys
+*.pem
+*.key
+*.crt
+
+# Personal/sensitive files
+config.local.*
+secrets/
+private/
+.env.secret
+
+# Backup files
+*.backup
+*.bak
+*.old
+
+# Optional directories
+.vscode/
+!.vscode/extensions.json
+
+# Yarn
+.yarn/
+.pnp.*
+
+# Package manager locks (optional - choose one)
+# Uncomment the one you DON'T use:
+# package-lock.json  # if using yarn/pnpm
+# yarn.lock          # if using npm/pnpm  
+# pnpm-lock.yaml     # if using npm/yarn
